@@ -40,7 +40,8 @@ public class BruteCollinearPoints {
      *         or contains a repeated point
      */
     public BruteCollinearPoints(Point[] points) {
-        // TODO
+        if (points == null) {throw new IllegalArgumentException();}
+
     }
 
     /**
