@@ -122,6 +122,10 @@ public class Point implements Comparable<Point> {
         };
     }
 
+    public boolean equalTo(Point that) {
+        return (this.x == that.x && this.y == that.y);
+    }
+
 
     /**
      * Returns a string representation of this point.
